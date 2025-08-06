@@ -102,6 +102,11 @@ a {
     background-size: cover;
 }
 
+#green {
+    height: 50%;
+    background-color: #8DC63F;
+}
+
 
 /*! Tags */
 
