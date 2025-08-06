@@ -8,6 +8,10 @@ body {
 
 /*! Color */
 
+.dark-gray {
+    color: #424242;
+}
+
 .blue {
     color: #3B82F6;
 }
@@ -53,10 +57,61 @@ a {
     background-size: cover;
 }
 
+#donation-box {
+    background-color: #F0FCDB;
+}
+
+#donation-box .left ul li {
+    background-color: #424242;
+    color: white;
+}
+
+#first {
+    border-radius: 1rem 0rem 0rem 1rem;
+}
+
+#second {
+    border-radius: 0rem 1rem 1rem 0rem;
+}
+
+#quick-donate {
+    background-color: #8DC63F;
+}
+
+#image {
+    margin: 70px ;
+    height: 550px;
+    background-image: url(./assets/bashir-farooqi.jpg);
+}
+
+#one {
+    height: 300px;
+    background-image: url(./assets/checkup.jpg);
+    background-size: cover;
+}
+
+#two {
+    height: 300px;
+    background-image: url(./assets/ghee.jpg);
+    background-size: cover;
+}
+
+#a {
+    height: 476px;
+    background-image: url(./assets/dastarkhuwan.jpg);
+    background-size: cover;
+}
+
+
 /*! Tags */
 
 nav {
     border-bottom: 3px solid #EEEEEE;
+}
+
+.donate-button {
+    background-color: #95C24D;
+    color: white;
 }
 
 /*! Sizes */
