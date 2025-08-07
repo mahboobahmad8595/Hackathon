@@ -86,13 +86,13 @@ a {
 
 #one {
     height: 300px;
-    background-image: url(./assets/checkup.jpg);
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)) , url(./assets/checkup.jpg);
     background-size: cover;
 }
 
 #two {
     height: 300px;
-    background-image: url(./assets/ghee.jpg);
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)) , url(./assets/ghee.jpg);
     background-size: cover;
 }
 
@@ -125,6 +125,7 @@ a {
 
 nav {
     border-bottom: 3px solid #EEEEEE;
+    background-color: white;
 }
 
 .donate-button {
@@ -149,4 +150,12 @@ nav {
 
 .height-1 {
     height: 560px;
+}
+
+
+.footer-just {
+    height: 300px;
+    background-color: #3B82F6;
+    background-image: url(./assets/imgi_55_guide_back.3a5127e910c15a49f875.png);
+    background-size: cover;
 }
